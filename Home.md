@@ -1,4 +1,4 @@
-Welcome to the universal-verifier-app wiki!
+Notes
 
 
 [Vendor Specific QR Payloads](https://github.pathcheck.org/index.html)
